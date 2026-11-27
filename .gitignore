@@ -1,0 +1,38 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+
+# Environments
+.venv/
+.env
+venv/
+
+# Testing and notebooks
+.pytest_cache/
+.ipynb_checkpoints/
+.coverage
+
+# Sequencing and training data
+data/raw/*
+data/processed/*
+
+# Model weights
+models/*
+*.pt
+*.pth
+*.ckpt
+
+# Experiment tracking and outputs
+mlruns/
+outputs/
+logs/
+
+# macOS
+.DS_Store
+
+# IDE
+.vscode/
+.idea/
